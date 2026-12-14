@@ -1,0 +1,14 @@
+name: Review snapshot verification
+on:
+  push:
+    branches: [gk-review-88-hux9nz]
+permissions: {}
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Controlled result for commit and attempt
+        run: |
+          echo "Head A control"
+          exit 0
