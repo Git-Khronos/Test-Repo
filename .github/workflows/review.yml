@@ -10,5 +10,5 @@ jobs:
     steps:
       - name: Controlled result for commit and attempt
         run: |
-          echo "Head A control"
-          exit 0
+          echo "Head B: the first attempt should fail; rerun should pass"
+          test "$GITHUB_RUN_ATTEMPT" -gt 1
